@@ -8,7 +8,7 @@
 ## Состав
 
 ```
-blockchain_oop/
+творческое задание/
 ├── student_client_Senyushkin_Semen.py  # решение
 ├── zadanie_blockchain_oop.docx         # задание
 └── README.md
